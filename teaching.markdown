@@ -13,6 +13,7 @@ title: Teaching
     - “Janet really helped with both mathematical side of the class, and the intuition that was behind the math.”
     - “Janet was really great at getting into the specifics of how to solve the models and explaining the intuition for the concepts or results that we discussed in class.”
 - Economics 108: Data Science for Business and Economics, Winter 2025 — Teaching Assistant for Han Hong
+  - Outstanding TA Award (Economics Department)
   - <a href="documents/econ-108-winter-2025-teaching-evaluation.pdf" download>Teaching Evaluations</a>
   - Selected Student Comments
     - “I learned more about the mechanisms behind what we were doing in class.”
