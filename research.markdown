@@ -14,6 +14,6 @@ Fall 2025.
 
 #### Production in Time (with Tamar Yerushalmi)
 
-#### Disruptions to Dollars: The Case of Maritime Trade Shocks 
+#### What Gets Made?
 
 #### Learning by Doing and the Life Cycle of Innovation (with Gideon Moore and Sam Thau)
