@@ -4,9 +4,11 @@ title: Teaching
 
 ## Stanford University
 
-- Economics 152: Advanced Macroeconomics, Spring 2025 (with Adrien Auclert)
+- Economics 152: Advanced Macroeconomics, Spring 2025 — Teaching Assistant for Adrien Auclert
+  - <a href="documents/econ-152-spring-2025-teaching-evaluation.pdf" download>Download Spring 2025 evaluation (PDF)</a>
 - PhD Macroeconomics II Tutor, Winter 2025 (with Pete Klenow and Adrien Auclert)
-- Economics 108: Data Science for Business and Economics, 2024–2025 (with Han Hong)
+- Economics 108: Data Science for Business and Economics, Winter 2025 — Teaching Assistant for Han Hong
+  - <a href="documents/econ-108-winter-2025-teaching-evaluation.pdf" download>Download Winter 2025 evaluation (PDF)</a>
 
 ## Vanderbilt University
 
