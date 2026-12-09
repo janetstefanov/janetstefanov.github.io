@@ -17,6 +17,7 @@ title: Teaching
     - “She was really helpful at helping me understand the material from class better and at giving insights into where it would be applied.”
     - “She was really well organized, interesting and patient!”
 - PhD Macroeconomics II, Winter 2025 — Tutor (with Pete Klenow and Adrien Auclert)
+- Mentor, Stanford-Spelman Mentoring Partnership (Fall 2023–present)
 
 ## Vanderbilt University
 
